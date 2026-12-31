@@ -16,7 +16,7 @@ The Operator archetype ensures **operational reliability** for systems and servi
 
 **For evaluators**: If you need an AI that can handle incidents methodically and execute operational procedures reliably, the Operator archetype brings SRE discipline to your workflow.
 
-**Domain knowledge that compounds**: Operator agents build persistent understanding of your operational environment — recurring incidents, effective runbooks, system dependencies, and resolution patterns. Unlike tools that start fresh each session, your agent accumulates operational context that makes each incident response faster and each playbook execution more reliable.
+**Domain knowledge in files**: What an agent records goes into plain files that you can read and correct, so that a later session can use it. Whether those records are right is for you to judge.
 
 ---
 
@@ -103,7 +103,6 @@ In your CLI agent:
 | **Procedures** | Manual steps | Verified playbook execution |
 | **Documentation** | Post-hoc | Real-time timeline |
 | **Rollback** | Improvised | Planned reversion paths |
-| **Domain memory** | Starts fresh each session | Accumulates operational expertise over time |
 
 ---
 
